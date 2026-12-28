@@ -1,0 +1,3 @@
+{ "id": "pirate-round", "name": "The Pirate Round", "version": "1.0.0", "requiredBaseVersion": "49", "dependencies": {},
+  "description": "1694–1696: Henry Every's Fancy, the Red Sea, the taking of the Ganj-i-Sawai, and Madagascar — on a chart of the Indian Ocean.",
+  "author": "Beyond the Line", "provides": ["missions", "dialogue", "encyclopedia"] }

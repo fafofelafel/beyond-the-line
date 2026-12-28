@@ -1,0 +1,3 @@
+{ "id": "barbary", "name": "Barbary Coast", "version": "1.0.0", "requiredBaseVersion": "51", "dependencies": {},
+  "description": "Around 1700: corsairs of Algiers and Salé, Mediterranean passes, captivity and ransom — told seriously, from the captives' and the corsairs' side.",
+  "author": "Beyond the Line", "provides": ["missions", "dialogue", "encyclopedia"] }

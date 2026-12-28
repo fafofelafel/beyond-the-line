@@ -1,0 +1,3 @@
+{ "id": "red-flag", "name": "South China Sea", "version": "1.0.0", "requiredBaseVersion": "52", "dependencies": {},
+  "description": "A century later, 1807–1810: Zheng Yi Sao and the Red Flag Fleet off Guangdong — a junk battle, her fleet's code, and a negotiated surrender.",
+  "author": "Beyond the Line", "provides": ["missions", "dialogue", "encyclopedia"] }

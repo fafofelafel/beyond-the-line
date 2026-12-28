@@ -1,0 +1,3 @@
+{ "id": "sweet-trade", "name": "Women of the Sweet Trade", "version": "1.0.0", "requiredBaseVersion": "46", "dependencies": {},
+  "description": "1720: sail a short cruise with John Rackham, Anne Bonny and Mary Read, and follow the real trial at Spanish Town.",
+  "author": "Beyond the Line", "provides": ["missions", "dialogue", "encyclopedia"], "dateStart": [1720, 1, 1] }

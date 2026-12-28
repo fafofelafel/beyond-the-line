@@ -1,0 +1,3 @@
+{ "id": "museum", "name": "The Golden Age Museum", "version": "1.0.0", "requiredBaseVersion": "44", "dependencies": {},
+  "description": "A calm gallery with the Historian: real finds from the Whydah and Queen Anne's Revenge, and how historians know what they know. No fighting.",
+  "author": "Beyond the Line", "provides": ["encyclopedia", "missions"] }

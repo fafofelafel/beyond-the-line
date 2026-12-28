@@ -1,0 +1,3 @@
+{ "id": "ghosts", "name": "Ghosts and Legends", "version": "1.0.0", "requiredBaseVersion": "53", "dependencies": {},
+  "description": "Folklore, clearly labelled: sailors' yarns of phantom ships, St Elmo's fire, mermaids and Davy Jones — each checked against the record by the Historian.",
+  "author": "Beyond the Line", "provides": ["missions", "dialogue", "encyclopedia"], "labelInvented": true }

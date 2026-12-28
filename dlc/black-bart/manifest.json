@@ -1,0 +1,3 @@
+{ "id": "black-bart", "name": "Black Bart's Fortune", "version": "1.0.0", "requiredBaseVersion": "47", "dependencies": {},
+  "description": "June 1719 – February 1722: Bartholomew Roberts's career from his election off Príncipe to Cape Lopez, on a chart of Brazil and West Africa.",
+  "author": "Beyond the Line", "provides": ["missions", "dialogue", "encyclopedia"] }

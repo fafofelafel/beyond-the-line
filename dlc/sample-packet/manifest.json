@@ -1,0 +1,12 @@
+{
+  "id": "sample-packet",
+  "name": "The Letter Bag",
+  "version": "1.0.0",
+  "requiredBaseVersion": "41",
+  "dependencies": {},
+  "description": "Carry a bag of letters between colonies, hear the crew talk about mail from home, and learn how letters crossed the sea in 1718.",
+  "author": "Beyond the Line (sample pack)",
+  "provides": ["missions", "dialogue", "encyclopedia", "events"],
+  "dateStart": [1717, 1, 1],
+  "labelInvented": true
+}

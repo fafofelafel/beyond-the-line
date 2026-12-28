@@ -1,0 +1,3 @@
+{ "id": "tortuga", "name": "Buccaneers of Tortuga", "version": "1.0.0", "requiredBaseVersion": "50", "dependencies": {},
+  "description": "1660s–1670s: boucaniers of Tortuga and Henry Morgan's raids on Portobelo, Maracaibo and Panama — and how England turned on its own buccaneers.",
+  "author": "Beyond the Line", "provides": ["missions", "dialogue", "encyclopedia"] }

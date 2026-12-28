@@ -1,0 +1,3 @@
+{ "id": "hunters", "name": "Hunters of Pirates", "version": "1.0.0", "requiredBaseVersion": "45", "dependencies": {},
+  "description": "Play the other side in 1718: Lieutenant Robert Maynard's hunt for Blackbeard, from Spotswood's orders to Ocracoke Inlet.",
+  "author": "Beyond the Line", "provides": ["missions", "dialogue", "encyclopedia"] }

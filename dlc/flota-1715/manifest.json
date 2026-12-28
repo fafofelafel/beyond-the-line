@@ -1,0 +1,3 @@
+{ "id": "flota-1715", "name": "Treasure Fleet 1715", "version": "1.0.0", "requiredBaseVersion": "48", "dependencies": {},
+  "description": "July 1715 – early 1716: the hurricane that wrecked the Spanish treasure fleet off Florida, the salvage camp, and Henry Jennings's raid.",
+  "author": "Beyond the Line", "provides": ["missions", "dialogue", "encyclopedia"] }

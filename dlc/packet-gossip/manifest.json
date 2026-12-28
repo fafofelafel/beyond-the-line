@@ -1,0 +1,12 @@
+{
+  "id": "packet-gossip",
+  "name": "Letter Bag: Gossip",
+  "version": "1.0.0",
+  "requiredBaseVersion": "41",
+  "dependencies": { "sample-packet": "1.0.0" },
+  "loadAfter": ["sample-packet"],
+  "description": "A tiny add-on that needs The Letter Bag: the crew gossip about the letters you carry.",
+  "author": "Beyond the Line (sample pack)",
+  "provides": ["dialogue"],
+  "labelInvented": true
+}
