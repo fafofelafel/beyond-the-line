@@ -1,6 +1,6 @@
 // v294: offline play. The game, its built-in art and the content packs are kept on the iPad, so it opens with no internet.
 // Pictures that live on other websites are replaced by a plain text card while offline. Saves stay in the iPad's own storage, as before.
-var V = 'btl-offline-4121';
+var V = 'btl-offline-413';
 var SHELL = ['./', './index.html', './manifest.webmanifest'];
 var PH = '<svg xmlns="http://www.w3.org/2000/svg" width="500" height="360" viewBox="0 0 500 360"><rect width="500" height="360" fill="#1b0f0a"/><rect x="10" y="10" width="480" height="340" fill="none" stroke="#c6a15b" stroke-width="3"/><text x="250" y="170" text-anchor="middle" fill="#e4c98a" font-family="Georgia,serif" font-size="26">Picture not on this iPad</text><text x="250" y="208" text-anchor="middle" fill="#d3c196" font-family="Georgia,serif" font-size="20">It loads again when you are online</text></svg>';
 self.addEventListener('install', function (e) { self.skipWaiting(); e.waitUntil(caches.open(V).then(function (c) { return c.addAll(SHELL).catch(function () { }); })); });
